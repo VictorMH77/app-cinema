@@ -100,3 +100,7 @@
 ### 16. Stack técnica, repositório oficial e padronização para múltiplos agentes Antigravity
 - **Decisão:** Adotar **Flutter** como stack oficial do app LUMO (mobile e web) e centralizar o projeto no repositório GitHub `https://github.com/VictorMH77/app-cinema.git`, versionando na raiz os documentos de verdade (`AGENTS.md`, `DESIGN.md`, `DECISOES.md`, `README.md`, `TODO.md`), o template de PR (`.github/pull_request_template.md`) e skills compartilhadas em `.agents/skills/` (`criar-tela-lumo` e `revisar-pr-lumo`).
 - **Motivo:** Permitir que todos os integrantes do grupo trabalhem em paralelo cada um com seu próprio Antigravity mantendo consistência visual, técnica e de processo — herdando automaticamente as mesmas regras, tokens e checklists via Git, com isolamento por branches de feature (`feat/*`) após a fundação comum na `main`.
+
+### 17. Responsável pelo Design System, fundação Flutter e ordem de trabalho
+- **Decisão:** Victor Heringer será o responsável (guardião) pelo Design System (`LUMO-DS` no Figma + `DESIGN.md`) e pela construção da fundação técnica inicial em Flutter (`lib/core/`). A divisão das features entre os integrantes do grupo será definida após a conclusão do Design System.
+- **Motivo:** Centralizar a governança do Design System e da base técnica evita divergências visuais e estruturais enquanto a fundação está sendo criada, garantindo que o grupo receba uma base pronta e consistente antes de paralelizar o desenvolvimento das telas.

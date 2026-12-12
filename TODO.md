@@ -3,8 +3,7 @@
 > Regra do `AGENTS.md`: quando um item for resolvido, apague a linha.
 
 ## Setup e Colaboração
-- [ ] Aceitar licença do Xcode (`sudo xcodebuild -license`) e subir commit inicial para `https://github.com/VictorMH77/app-cinema.git`
-- [ ] Definir a divisão de features e o responsável (guardião) pelo Design System entre os integrantes do grupo
+- [ ] Definir a divisão de features entre os integrantes do grupo (após finalizar o Design System)
 
 ## Fundação Flutter (fazer na `main` antes de paralelizar telas)
 - [ ] Inicializar projeto Flutter (mobile + web) com `analysis_options.yaml` rigoroso
